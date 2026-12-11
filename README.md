@@ -42,7 +42,7 @@ The server talks to the running app over a local socket. Recordings stay on your
 
 ## Pricing
 
-Recording, editing and export are free, with no watermark. Free accounts get 300 credits for the AI features and 10 agent-edited recordings. Pro ($19.99/month or $119.99/year) removes the agent limit.
+Recording, editing and export are free, with no watermark. Free accounts get 300 credits for the AI features and 10 agent-edited recordings.
 
 ## Links
 
