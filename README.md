@@ -4,7 +4,7 @@ Ciny is a screen recorder for Mac with an editor that coding agents can drive. I
 
 A typical use: at the end of a Claude Code session you type "make a video of what you changed". Claude starts a recording, clicks through the feature, and edits the take into a short demo or changelog clip.
 
-https://ciny.io/?utm_source=github&utm_medium=mcp-dir&utm_campaign=ciny-mcp
+https://ciny.io/
 
 ## What the agent can do
 
