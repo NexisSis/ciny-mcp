@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 'use strict'
 
 // A pipe between the agent's stdio and the running Ciny's socket. It does not
