@@ -84,7 +84,7 @@ Yes. Recording, editing and export all happen on your Mac, and the MCP connectio
 Yes, a free one. You sign in once in the app. The agent tools stop working while you are signed out.
 
 **What does it cost?**
-Recording, editing by hand and export are free, with no watermark. A free account gets 300 credits for the AI features and 10 recordings edited by an agent. Pro is $19.99 a month or $119.99 a year and removes the agent limit. See [pricing](https://ciny.io/pricing/?utm_source=github&utm_medium=mcp-dir&utm_campaign=ciny-mcp&utm_content=pricing).
+Recording, editing by hand and export are free, with no watermark. A free account gets 300 credits for the AI features and 10 recordings edited by an agent. See [pricing](https://ciny.io/pricing/?utm_source=github&utm_medium=mcp-dir&utm_campaign=ciny-mcp&utm_content=pricing).
 
 **Can the agent record or delete without asking?**
 No. Ciny asks you before an agent starts a recording or deletes one.
