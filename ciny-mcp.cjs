@@ -4,13 +4,14 @@
 // understand the protocol: all MCP logic lives in the app, so new tools
 // do not require users to reinstall.
 const net = require('node:net')
+const os = require('node:os')
+const path = require('node:path')
 
-const socketPath = process.argv[2]
-
-if (!socketPath) {
-  process.stderr.write('Usage: ciny-mcp <socket path>\n')
-  process.exit(2)
-}
+// Ciny's Connect button passes the socket path. Run on its own (npx ciny-mcp),
+// the bridge uses the path a standard install of the app listens on.
+const socketPath =
+  process.argv[2] ||
+  path.join(os.homedir(), 'Library', 'Application Support', 'Ciny', 'agent.sock')
 
 const socket = net.connect(socketPath)
 
