@@ -1,0 +1,12 @@
+Documentation and images in this repository
+
+Copyright (c) 2026 Ciny
+
+The README and the images in assets/ are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0). You may copy and adapt them,
+for example in an MCP directory listing, as long as you credit Ciny and link to
+https://ciny.io. License text: https://creativecommons.org/licenses/by/4.0/
+
+The Ciny app, including the MCP server that ships inside it, is not covered by
+this license. It is proprietary software, free to download from https://ciny.io
+and used under the terms at https://ciny.io/terms/
