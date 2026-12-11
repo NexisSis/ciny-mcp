@@ -1,13 +1,36 @@
 {
   "name": "ciny-mcp",
   "version": "0.1.34",
-  "description": "MCP server for Ciny, a Mac screen recorder. Lets Claude Code, Codex and Cursor record, edit and export demo videos.",
+  "description": "Stdio bridge to the Ciny Mac app, so Claude Code, Codex and Cursor can record, edit and export screen recordings. Needs Ciny running on macOS 14+.",
   "license": "MIT",
-  "bin": { "ciny-mcp": "ciny-mcp.cjs" },
-  "files": ["ciny-mcp.cjs", "skills"],
-  "os": ["darwin"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "ciny-mcp": "ciny-mcp.cjs"
+  },
+  "files": [
+    "ciny-mcp.cjs",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "homepage": "https://ciny.io",
-  "repository": { "type": "git", "url": "git+https://github.com/NexisSis/ciny-mcp.git" },
-  "keywords": ["mcp", "mcp-server", "model-context-protocol", "claude-code", "screen-recorder", "macos", "video-editing"]
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NexisSis/ciny-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-code",
+    "screen-recorder",
+    "macos",
+    "video-editing"
+  ],
+  "mcpName": "io.github.NexisSis/ciny-mcp"
 }

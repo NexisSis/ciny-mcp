@@ -48,7 +48,17 @@ The Other tab in Settings → Agents shows a config with the exact paths for you
 }
 ```
 
-The command is the Ciny app itself, run as Node, so there is nothing else to install. The server talks to the running app over a local socket. Ciny has to be open while the agent works. If it isn't, the agent gets "Ciny is not running".
+Or use the npm package, which finds the app's socket on its own:
+
+```json
+{
+  "mcpServers": {
+    "ciny": { "command": "npx", "args": ["-y", "ciny-mcp"] }
+  }
+}
+```
+
+With the first config, the command is the Ciny app itself, run as Node, so there is nothing else to install. The server talks to the running app over a local socket. Ciny has to be open while the agent works. If it isn't, the agent gets "Ciny is not running".
 
 More detail in the [setup guide](https://ciny.io/blog/screen-recorder-mcp-setup/?utm_source=github&utm_medium=mcp-dir&utm_campaign=ciny-mcp&utm_content=install).
 
