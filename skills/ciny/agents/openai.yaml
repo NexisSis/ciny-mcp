@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ciny"
+  short_description: "Edit screen recordings into demo videos"
+  default_prompt: "Use $ciny to trim the silence in my last recording, zoom in on the clicks and export an MP4."

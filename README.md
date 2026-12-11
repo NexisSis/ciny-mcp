@@ -90,7 +90,7 @@ Recording, editing by hand and export are free, with no watermark. A free accoun
 No. Ciny asks you before an agent starts a recording or deletes one.
 
 **Is the source code here?**
-No. Ciny is a closed-source app and the MCP server ships inside it. This repo holds the docs and the listing for MCP directories. Bugs and questions are welcome in [Issues](https://github.com/NexisSis/ciny-mcp/issues) or at hello@ciny.io.
+Part of it. `ciny-mcp.cjs` is the stdio entry point your agent runs: a 30-line pipe to the socket of the running Ciny app, where the tools live. `skills/ciny/` is the skill Connect installs, so you can read exactly what the agent is told or copy it into your own setup. Both are MIT. The Ciny app itself is closed source. Bugs and questions are welcome in [Issues](https://github.com/NexisSis/ciny-mcp/issues) or at hello@ciny.io.
 
 **Which Macs?**
 macOS 14 or later, on Apple Silicon or Intel.
